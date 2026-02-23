@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chắp cánh ước mơ</title>
+
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f2f2f2;
+      color:#111;
+    }
+
+    .page{
+      width: 920px;
+      margin: 28px auto;
+      border: 2px solid #777;
+      background:#fafafa;
+    }
+
+    /* ===== HEADER ===== */
+    .header{
+      text-align:center;
+      padding: 14px 18px 12px;
+      border-bottom: 2px solid #777;
+      background:#f7f7f7;
+    }
+    .author{
+      font-size: 12px;
+      font-style: italic;
+      margin-bottom: 6px;
+      color:#333;
+    }
+    .header h1{
+      margin:0;
+      font-size: 22px;
+      color:#c40000;
+      font-weight: 700;
+    }
+    .header h2{
+      margin: 4px 0 0;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* ===== TEXT ===== */
+    .section{
+      padding: 10px 18px;
+      border-bottom: 2px solid #777;
+    }
+    .section h3{
+      margin: 0 0 6px;
+      text-align:center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .section p{
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.55;
+      text-align: justify;
+    }
+
+    /* ===== MEDIA ===== */
+    .media{
+      padding: 12px 18px 14px;
+      border-bottom: 2px solid #777;
+    }
+    .media-grid{
+      display:flex;
+      gap: 22px;
+    }
+
+    .photos{
+      flex:1;
+    }
+    .title{
+      text-align:center;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+
+    .photo-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .photo-grid img{
+      width:100%;
+      height:165px;
+      object-fit:cover;
+      border:2px solid #666;
+    }
+    .photo-grid img.no-border{
+      border:none;
+    }
+
+    .video{
+      width:360px;
+    }
+    .video video{
+      width:100%;
+      height:240px;
+      border:2px solid #666;
+      background:#000;
+    }
+    .note{
+      font-size:11px;
+      text-align:center;
+      margin-top:6px;
+    }
+
+    /* ===== COMMENT ===== */
+    .comment{
+      background:#d9d9d9;
+      padding:10px 18px;
+      border-bottom:2px solid #777;
+    }
+    .comment h3{
+      text-align:center;
+      font-size:13px;
+      margin-bottom:10px;
+    }
+    .form-row{
+      display:flex;
+      gap:10px;
+      margin-bottom:10px;
+      align-items:center;
+    }
+    label{font-size:12px;width:70px;}
+    input, textarea{
+      border:1px solid #666;
+      padding:5px;
+      font-size:12px;
+    }
+    textarea{
+      width:420px;
+      height:70px;
+    }
+    .btn{
+      padding:4px 12px;
+      border:1px solid #333;
+      cursor:pointer;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer{
+      background:#bfbfbf;
+      padding:10px 18px;
+      font-size:11px;
+    }
+    .footer pre{
+      margin:0;
+      line-height:1.4;
+    }
+  </style>
+</head>
+
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="author">Người làm: <b>Nguyễn Kiên Cường</b> – Lớp <b>12A4</b></div>
+    <h1>Chắp cánh ước mơ</h1>
+    <h2>Báo tường của lớp 12A4 kỉ niệm ngày ra trường</h2>
+  </div>
+
+  <div class="section">
+    <h3>Cảm xúc ngày ra trường</h3>
+    <p>
+      Hôm nay là một ngày đặc biệt và đáng nhớ trong cuộc sống của mỗi học sinh chúng ta. Sau nhiều năm gắn bó, đồng hành và vui buồn, đến cuối cùng chúng ta đã hoàn thành hành trình học tập của lớp 12a9 và chuẩn bị bước sang một chặng đường mới của cuộc đời. Ngày ra trường luôn mang đến những cảm xúc khó tả: vừa bồi hồi, xúc động, vừa tiếc nuối, vừa háo hức cho tương lai. Dù mai này mỗi người một nơi, những kỉ niệm dưới mái trường sẽ mãi là hành trang quý giá.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Chắp cánh ước mơ</h3>
+    <p>
+      Trong cuộc sống, mỗi người chúng ta đều có những ước mơ, những mục tiêu riêng.
+        Ước mơ giống như ngọn lửa thắp sáng con đường phía trước, giúp ta có thêm động lực để
+        vượt qua khó khăn, thử thách. Từ mái trường thân yêu, chúng ta mang theo niềm tin,
+        kiến thức và khát vọng để bước tiếp. Hãy luôn nỗ lực, bền bỉ, và dũng cảm theo đuổi
+        ước mơ của mình. Thành công không đến từ may mắn, mà đến từ sự cố gắng không ngừng.
+    </p>
+  </div>
+
+  <div class="media">
+    <div class="media-grid">
+
+      <div class="photos">
+        <div class="title">Góc Ảnh</div>
+        <div class="photo-grid">
+          <img src="caption-tot-nghiep-ngan-jpg.webp">
+          <img src="images.jfif">
+          <img class="no-border" src="KG_d8666.jpg">
+          <img class="no-border" src="image.jpg">
+        </div>
+      </div>
+
+      <div class="video">
+        <div class="title">Video</div>
+        <video controls>
+          <source src="Video.mp4">
+        </video>
+        <div class="note">Kỉ niệm năm học</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="comment">
+    <h3>Bình luận</h3>
+    <div class="form-row">
+      <label>Email:</label>
+      <input type="email">
+    </div>
+    <div class="form-row">
+      <label>Bình luận:</label>
+      <textarea></textarea>
+    </div>
+    <button class="btn">Gửi</button>
+  </div>
+
+  <div class="footer">
+<pre>
+BÀI THI: BÁO TƯỜNG – LỚP 12A4
+Trường: Nguyễn Bỉnh Khiêm
+GVCN: Nguyễn Thị Hoa
+Người làm: Nguyễn Kiên Cường 
+</pre>
+  </div>
+
+</div>
+</body>
+</html>
